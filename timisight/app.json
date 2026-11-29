@@ -2,6 +2,7 @@
   "expo": {
     "name": "TimiSight",
     "slug": "timisight",
+    "owner": "christalknights-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -41,6 +42,15 @@
       "auth0": {
         "domain": "dev-p2iugivimzir6tq0.us.auth0.com",
         "clientId": "pzK3QwxU4Sjjj6903P9RWVPzYfxZjOU0"
+      },
+      "hasGoogleMapsKey": false,
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "572a4d66-56d5-4c8e-91a2-6f970d8abc89"
       }
     },
     "ios": {
